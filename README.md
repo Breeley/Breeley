@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Breeley 👋
 
-<!--
-**Breeley/Breeley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT support & systems administration, with a focus on Linux, networking and troubleshooting.
 
-Here are some ideas to get you started:
+## About
+- Holder of a two-year degree (Bac+2) in web and mobile web development, now moving into IT support and operations (helpdesk, sysadmin).
+- Based in Occitanie, France.
+- Open to junior roles, internships and work-study opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- **Homelab:** a Debian server running a LAMP stack, where I practise break-and-fix scenarios to get better at diagnosing and repairing services.
+- Building my Linux administration and networking fundamentals.
+
+## Skills
+- **Systems:** Debian, Apache, MariaDB/MySQL, PHP (LAMP)
+- **Support:** troubleshooting, documentation, user assistance
+- **Web:** HTML, CSS, JavaScript
+
+## Contact
+Open to messages through GitHub.
